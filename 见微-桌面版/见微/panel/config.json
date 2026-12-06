@@ -1,0 +1,18 @@
+{
+  "d1MinN": 5,
+  "d2MinPerMonth": 3,
+  "d2FlatSeconds": 5,
+  "d3GapDays": 7,
+  "d3MinN": 5,
+  "purposeWeights": {
+    "exercise": 0.9,
+    "diet": 0.8,
+    "sleep": 0.9,
+    "mood": 0.8
+  },
+  "defaultWeight": 0.5,
+  "hr": {
+    "lowBelow": 60,
+    "highAbove": 100
+  }
+}
